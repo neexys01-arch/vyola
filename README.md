@@ -32,11 +32,18 @@ Il faut aussi 4 Go de place libre et Internet.
 
 ## Les deux modèles
 
-- **Maestro** : prend son temps, pour les plus beaux clips. 1 vidéo tous les 3 jours.
-- **Solo** : rapide et simple. 3 vidéos tous les 3 jours.
+- **Maestro** : prend son temps, pour les plus beaux clips. Prend plus de jetons.
+- **Solo** : rapide et simple. Prend moins de jetons.
+
+Chaque analyse et chaque clip prend des jetons. L'app montre le pourcentage qu'il te reste, et la réserve se remplit tous les 3 jours.
+
+## Le mode Campagne
+
+Une marque ou un créateur te demande des clips avec des règles ? Colle-les : Vyola remplit une fiche (durée, logo, texte, hashtags), l'applique à tes clips et te donne une liste à vérifier avant de poster.
 
 ## Bon à savoir
 
+- Un petit logo Vyola apparaît en bas à droite des clips. Tu peux l'enlever dans les réglages, onglet Montage.
 - Les mises à jour arrivent toutes seules : un bouton apparaît dans l'app.
 - Tu es responsable de ce que tu publies : utilise tes vidéos, ou demande l'accord du créateur.
 

@@ -39,3 +39,9 @@ Il faut aussi 4 Go de place libre et Internet.
 
 - Les mises à jour arrivent toutes seules : un bouton apparaît dans l'app.
 - Tu es responsable de ce que tu publies : utilise tes vidéos, ou demande l'accord du créateur.
+
+## © Copie interdite
+
+© 2026 Vyola, tous droits réservés. Tu peux utiliser Vyola gratuitement et partager le lien de cette page. Il est interdit de copier, modifier, revendre ou republier l'app, ou de reprendre son nom, son logo ou sa mascotte, sans l'accord écrit de l'auteur. Les logiciels libres utilisés par Vyola gardent leur propre licence.
+
+**La seule adresse officielle est `github.com/neexys01-arch/vyola`.** Si tu trouves Vyola ailleurs, ne l'installe pas.
